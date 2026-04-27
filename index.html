@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PM107 Calculator</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="window">
+        <div class="main-frame">
+            <div class="logo"></div>
+            <div class="app-title">PM107 Calculator</div>
+
+            <div class="display-container">
+                <div class="expression" id="expression">0</div>
+                <div class="result" id="result"></div>
+            </div>
+
+            <div class="btn btn-history" onclick="openHistory()"></div>
+
+            <div class="btn btn-1" onclick="append('1')"></div>
+            <div class="btn btn-2" onclick="append('2')"></div>
+            <div class="btn btn-3" onclick="append('3')"></div>
+
+            <div class="btn btn-plus" onclick="append('+')"></div>
+            <div class="btn btn-minus" onclick="append('-')"></div>
+            <div class="btn btn-times" onclick="append('*')"></div>
+            <div class="btn btn-4" onclick="append('4')"></div>
+            <div class="btn btn-5" onclick="append('5')"></div>
+            <div class="btn btn-6" onclick="append('6')"></div>
+
+            <div class="btn btn-divide" onclick="append('/')"></div>
+            <div class="btn btn-open-paren" onclick="append('(')"></div>
+            <div class="btn btn-close-paren" onclick="append(')')"></div>
+            <div class="btn btn-7" onclick="append('7')"></div>
+            <div class="btn btn-8" onclick="append('8')"></div>
+            <div class="btn btn-9" onclick="append('9')"></div>
+
+            <div class="btn btn-sqrt" onclick="append('√(')"></div>
+            <div class="btn btn-power" onclick="append('^')"></div>
+            <div class="btn btn-log" onclick="append('log(')"></div>
+            <div class="btn btn-0" onclick="append('0')"></div>
+            <div class="btn btn-dot" onclick="append('.')"></div>
+            <div class="btn btn-clear" onclick="clearAll()"></div>
+
+            <div class="btn btn-sin" onclick="append('sin(')"></div>
+            <div class="btn btn-cos" onclick="append('cos(')"></div>
+            <div class="btn btn-tan" onclick="append('tan(')"></div>
+            <div class="btn btn-pi" onclick="append('π')"></div>
+            <div class="btn btn-e" onclick="append('e')"></div>
+            <div class="btn btn-inverse" onclick="append('^(-1)')"></div>
+
+            <div class="btn btn-arcsin" onclick="append('asin(')"></div>
+            <div class="btn btn-arccos" onclick="append('acos(')"></div>
+            <div class="btn btn-arctan" onclick="append('atan(')"></div>
+            <div class="btn btn-equal" onclick="calculate()"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

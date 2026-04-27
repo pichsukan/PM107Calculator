@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Nunito', sans-serif;
+    user-select: none;
+}
+
+body {
+    background: transparent;
+    overflow: hidden;
+}
+
+.window {
+    width: 300px;
+    height: 400px;
+    position: relative;
+    -webkit-app-region: drag; 
+}
+
+.main-frame {
+    position: absolute;
+    top: 0;         
+    left: 0;        
+    width: 300px;
+    height: 400px;
+    background-image: url('background.png'); 
+    background-size: 300px 400px; 
+    background-repeat: no-repeat;
+    border-radius: 20px;
+}
+
+.logo {
+    position: absolute;
+    width: 25px;
+    height: 28px;
+    left: 36px;
+    top: 20px;
+    background: url('logo.png');
+}
+
+.app-title {
+    position: absolute;
+    width: 160px;
+    left: 70px;
+    top: 23px;
+    color: #FFFEFE;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 16px;
+    text-shadow: 0px 4px 4px #F5B6D4;
+}
+
+.display-container {
+    position: absolute;
+    width: 240px;
+    height: 80px;
+    left: 31px;
+    top: 53px;
+    background-image: url('Display.png'); 
+    background-size: 100% 100%; 
+    background-repeat: no-repeat;
+    -webkit-app-region: no-drag;
+}
+
+#expression {
+    position: absolute;
+    width: 200px;
+    height: 40px;
+    left: 19px;
+    top: 11px;
+    color: #F5B6D4;
+    font-weight: 700;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+#result {
+    position: absolute;
+    width: 200px;
+    height: 20px;
+    left: 19px;
+    top: 51px;
+    color: rgba(245, 182, 212, 0.8);
+    font-weight: 700;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.btn {
+    position: absolute;
+    box-sizing: border-box;
+    cursor: pointer;
+    -webkit-app-region: no-drag;
+    transition: transform 0.1s;
+    background-size: 100% 100% !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+}
+
+.btn:active { transform: scale(1.15); }
+
+.btn-history { width: 100px; height: 30px; left: 31px; top: 147px; background-image: url('history.png'); }
+.btn-1 { width: 30px; height: 30px; left: 150px; top: 147px; background-image: url('1.png'); }
+.btn-2 { width: 30px; height: 30px; left: 195px; top: 147px; background-image: url('2.png'); }
+.btn-3 { width: 30px; height: 30px; left: 241px; top: 147px; background-image: url('3.png'); }
+
+.btn-plus { width: 30px; height: 30px; left: 31px; top: 185px; background-image: url('plus.png'); }
+.btn-minus { width: 30px; height: 30px; left: 70px; top: 185px; background-image: url('minus.png'); }
+.btn-times { width: 30px; height: 30px; left: 110px; top: 185px; background-image: url('times.png'); }
+.btn-4 { width: 30px; height: 30px; left: 150px; top: 185px; background-image: url('4.png'); }
+.btn-5 { width: 30px; height: 30px; left: 195px; top: 185px; background-image: url('5.png'); }
+.btn-6 { width: 30px; height: 30px; left: 241px; top: 185px; background-image: url('6.png'); }
+
+.btn-divide { width: 30px; height: 30px; left: 31px; top: 222px; background-image: url('divine.png'); }
+.btn-open-paren { width: 30px; height: 30px; left: 70px; top: 222px; background-image: url('o.png'); }
+.btn-close-paren { width: 30px; height: 30px; left: 110px; top: 222px; background-image: url('f.png'); }
+.btn-7 { width: 30px; height: 30px; left: 150px; top: 222px; background-image: url('7.png'); }
+.btn-8 { width: 30px; height: 30px; left: 195px; top: 222px; background-image: url('8.png'); }
+.btn-9 { width: 30px; height: 30px; left: 241px; top: 222px; background-image: url('9.png'); }
+
+.btn-sqrt { width: 30px; height: 30px; left: 31px; top: 257px; background-image: url('sroot.png'); }
+.btn-power { width: 30px; height: 30px; left: 70px; top: 257px; background-image: url('power.png'); }
+.btn-log { width: 30px; height: 30px; left: 110px; top: 257px; background-image: url('log.png'); }
+.btn-0 { width: 30px; height: 30px; left: 150px; top: 257px; background-image: url('0.png'); }
+.btn-dot { width: 30px; height: 30px; left: 195px; top: 257px; background-image: url('dot.png'); }
+.btn-clear { width: 30px; height: 30px; left: 241px; top: 257px; background-image: url('c.png'); }
+
+.btn-sin { width: 30px; height: 30px; left: 31px; top: 294px; background-image: url('sin.png'); }
+.btn-cos { width: 30px; height: 30px; left: 70px; top: 294px; background-image: url('cos.png'); }
+.btn-tan { width: 30px; height: 30px; left: 110px; top: 294px; background-image: url('tan.png'); }
+.btn-pi { width: 30px; height: 30px; left: 150px; top: 294px; background-image: url('pie.png'); }
+.btn-e { width: 30px; height: 30px; left: 195px; top: 294px; background-image: url('e.png'); }
+.btn-inverse { width: 30px; height: 30px; left: 241px; top: 294px; background-image: url('inverse.png'); }
+
+.btn-arcsin { width: 40px; height: 30px; left: 31px; top: 330px; background-image: url('arcsin.png'); }
+.btn-arccos { width: 40px; height: 30px; left: 80px; top: 330px; background-image: url('arccos.png'); }
+.btn-arctan { width: 40px; height: 30px; left: 129px; top: 330px; background-image: url('arctan.png'); }
+.btn-equal { width: 92px; height: 30px; left: 179px; top: 330px; background-image: url('equal.png'); }
